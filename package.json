@@ -1,12 +1,12 @@
 {
   "name": "devpulse",
   "version": "1.0.0",
-  "description": "DevPulse – Internal Tech Issue & Feature Tracker API",
+  "description": "DevPulse \u2013 Internal Tech Issue & Feature Tracker API",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "nodemon --exec ts-node server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js"
+    "dev": "node api.js && nodemon --exec ts-node server.ts",
+    "build": "node api.js && tsc",
+    "start": "node api.js && node dist/server.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
